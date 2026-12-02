@@ -152,3 +152,9 @@ Next actions:
 
 No VIN decoding algorithm, synthetic VIN fixture or all-module coverage claim is approved yet.
 
+### Further Ford South Africa service-access findings
+- Ford SA says dealer-performed service records are linked to the vehicle/VIN and viewable through the owner's Ford account or app. This is service history, not a complete factory build sheet.
+- Ford SA states that only Ford dealers can verify warranty, recall and the latest repair information directly from Ford. This is the clearest public South African statement about access to current vehicle-specific repair information found in this pass.
+- Ford's official PTS/service-information guide describes VIN-based vehicle selection and technical-information subscriptions in the Ford service-information environment. Regional access and coverage are not established for South Africa; do not assume the US/other-market subscription route applies locally.
+- The acquisition document now recommends authorised dealer build/specification printouts, direct diagnostic identification, and licensed technical documentation. It explicitly rejects scraping/automating dealer portals as an assumed integration route.
+
