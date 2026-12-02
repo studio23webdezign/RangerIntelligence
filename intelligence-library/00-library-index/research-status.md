@@ -93,3 +93,33 @@ The 2022 South African brochure found in this search is not the Next-Generation 
 3. Extract all trim/body/drive/transmission combinations into normalized records, not just engine-family summaries.
 4. Confirm production cut-in dates for the revised MY2026 powertrains and distinguish them from announcement dates.
 5. Validate the engineering platform code from Ford service/parts information; avoid assuming RA/RB are the platform engineering code.
+
+
+## Sprint 1 — VIN identity and South African generation transition
+
+### Confirmed from official Ford South Africa sources
+- Ford states the VIN is a structured 17-character identifier and lists locations: right-side floor panel beside the front seat, left side of instrument panel, vehicle identification plate in the right-hand door aperture, and registration document. Ford cautions that the international model shown may differ from local specification; the relevant owner's manual should be checked for exact location.
+- Ford's engine-code guidance says the engine number is unique to each engine/vehicle and advises owners to obtain it through the registration authority or Ford dealer. Some engine numbers may require technical work to view. This is not the same thing as a public engine-family code, engine type code, ECU part number or calibration identifier.
+- Ford SA confirms previous-generation Ranger production at Silverton ended on 10 November 2022.
+- Ford's Next-Generation overview says Double Cab models launched in December 2022, with Single Cab and Rap Cab models scheduled for early 2023. The initial SA engine families included 2.0L Single Turbo, 2.0L Bi-Turbo and 3.0L V6 turbodiesel.
+- Ford's July 2023 plant update confirms Next-Gen Ranger production started in mid-November 2022; Double Cab ramped first, followed by Single Cab and Super Cab early in 2023. It explicitly excludes fully imported Next-Gen Ranger Raptors from the local production count.
+- Ford's owner-manual portal accepts VIN or year/model to retrieve the relevant owner manual.
+
+### Matrix correction
+The earlier 2022 row treated the July 2022 previous-generation brochure as the only 2022 evidence and left P703 availability unestablished. That is now corrected: South African P703 production began mid-November 2022 and Double Cab customer launch occurred in December 2022. The older 2022 brochure remains an exclusion/control source only. Calendar-year 2022 still spans both generations, so registration year alone cannot identify platform.
+
+### Identity data model — do not conflate identifiers
+- VIN: 17-character vehicle identity; use as the primary lookup key when authorised Ford build data is available.
+- Engine serial/number: unique stamped engine identifier; Ford directs owners to dealer/registration authority for retrieval.
+- Engine family/type: engineering-level engine classification; exact P703 South African codes still need official parts/service data.
+- ECU hardware/part number and calibration/strategy ID: separate identifiers to obtain from diagnostic identification or Ford service/build records; not established by brochures.
+- Transmission/axle/body/trim build codes: separate build attributes; obtain from VIN-specific build data or correct vehicle identification plate documentation.
+
+### Privacy and data handling
+Do not put a customer's full VIN, registration number, engine serial number or personal owner data in the public GitHub research library. Store only redacted examples or synthetic test VINs. A future app should process a VIN locally where possible and explain any external lookup before sending it to a service.
+
+### Remaining Sprint 1 work
+1. Obtain an authoritative South African P703 VIN decoder/build-data field definition or Ford dealer/service parts lookup reference.
+2. Determine the exact engine type/family codes and production-date cut-ins from Ford service/parts data.
+3. Identify local/imported Raptor build origin and VIN-specific configuration separately.
+4. Build a synthetic VIN test fixture only after a licensed/authoritative decoding specification is sourced; do not infer engine from a guessed VIN character map.
