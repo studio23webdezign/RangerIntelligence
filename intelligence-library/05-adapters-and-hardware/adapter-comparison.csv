@@ -1,0 +1,3 @@
+manufacturer,model,transport,android_support,vehicle_network_claims,hardware_revision,firmware,source_id,evidence_status,p703_test_status,notes
+OBDLink,EX,USB 2.0 via USB OTG,Manufacturer states Android support with OTG,"Legislated OBD-II protocols; Ford MS-CAN per manufacturer",TBD,TBD,OBDLINK-COMPARE;OBDLINK-EX,DOCUMENTED,NOT TESTED,"Candidate only; verify USB chipset/interface and exact P703 coverage."
+OBDLink,MX+,Bluetooth Classic,Manufacturer states Android support,"Legislated OBD-II protocols; Ford MS-CAN per manufacturer",TBD,TBD,OBDLINK-COMPARE;OBDLINK-MXP,DOCUMENTED,NOT TESTED,"Candidate only; verify pairing/API behaviour and exact P703 coverage."
