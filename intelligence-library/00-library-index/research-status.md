@@ -123,3 +123,32 @@ Do not put a customer's full VIN, registration number, engine serial number or p
 2. Determine the exact engine type/family codes and production-date cut-ins from Ford service/parts data.
 3. Identify local/imported Raptor build origin and VIN-specific configuration separately.
 4. Build a synthetic VIN test fixture only after a licensed/authoritative decoding specification is sourced; do not infer engine from a guessed VIN character map.
+
+## Sprint 1 — VIN-led build-data acquisition workflow
+
+### New sources registered
+- Ford South Africa field-service-action guidance: confirms the 17-character VIN is used for its public recall/field-action lookup, identifies windscreen and driver-side front/rear door-opening label locations, and directs owners to a Ford dealer or customer relations centre for further field-action details.
+- Ford UK/Europe customer privacy notice: describes Ford's VIN-linked service workflow, including model/age/software/technical specification context and technician access to vehicle-specific repair, maintenance, wiring-diagram and software-update information. This is evidence for the described UK/Europe workflow only; South African system access and data fields remain to be confirmed.
+
+### New library document
+- `01-ford-vehicle-platform/vin-build-data-acquisition.md` defines the VIN-led research workflow, distinct identity fields, privacy rules, dealer questions and Sprint 1 exit criteria.
+
+### Important technical conclusions
+- A public Ford SA VIN recall lookup is not a complete vehicle build sheet and must not be represented as a VIN decoder.
+- Ford SA public support pages establish the VIN length and practical locations, but do not publish a P703 VIN character map or a complete VIN-to-engine mapping.
+- A Ford UK/Europe notice describes Ford's service system using VIN-linked vehicle-specific technical information. Do not assume the same product, permissions, data fields or availability in South Africa without confirmation.
+- US-market Ford owner-manual examples showing engine, transmission, axle and calibration fields on vehicle plates are market-specific examples only. They are not proof of South African P703 label layout or code semantics.
+- Engine serial number, engine family/type, ECU hardware number and ECU calibration/strategy ID remain separate identifiers.
+
+### Sprint 1 status
+**OPEN — not ready to close.**
+
+Next actions:
+1. Obtain a VIN-specific South African P703 build/specification record through an authorised Ford dealer or service/parts information route.
+2. Ask Ford SA/dealer which authorised service-information product provides P703 wiring diagrams, connector views, module topology and diagnostic procedures.
+3. Verify exact engine type codes, transmission designations and PCM/TCM hardware/calibration identities from VIN-specific records and vehicle diagnostics.
+4. Confirm how imported Raptor variants are represented in the South African build/parts information.
+5. Validate the existing applicability CSV structurally and normalize detailed trim/body/drive/transmission rows only when supported by dated official sources.
+
+No VIN decoding algorithm, synthetic VIN fixture or all-module coverage claim is approved yet.
+
