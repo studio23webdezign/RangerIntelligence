@@ -1,0 +1,6 @@
+market,model_year,platform_code,trim,engine_family,engine_code,transmission,source_id,evidence_status,notes
+South Africa,,,,,,,,PROVISIONAL,Populate from official Ford SA documentation and VIN-specific service data; do not infer fitment.
+Australia,,,,,,,,PROVISIONAL,Populate from official Ford market documentation.
+Europe,,,,,,,,PROVISIONAL,Populate from official Ford market documentation.
+Thailand,,,,,,,,PROVISIONAL,Populate from official Ford market documentation.
+Other markets,,,,,,,,PROVISIONAL,Add rows only when authoritative source is found.
