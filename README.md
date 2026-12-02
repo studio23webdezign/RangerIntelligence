@@ -28,3 +28,7 @@ The Gradle wrapper is not included in this initial commit. Android Studio can us
 
 ## Roadmap
 USB OTG/Bluetooth transport abstractions → validated read-only OBD-II → verified Ford-specific definitions → expanded module coverage.
+
+## Technical intelligence library
+
+The research knowledge base is maintained separately from the Android app in [`intelligence-library/`](intelligence-library/README.md). It covers P703 vehicle and engine applicability, workshop-document indexing, diagnostic protocols, USB/Bluetooth adapters, Android transport integration, structured diagnostic data and validation. Every claim carries an evidence status; the initial library is research scaffolding, not proof of real-vehicle compatibility.
