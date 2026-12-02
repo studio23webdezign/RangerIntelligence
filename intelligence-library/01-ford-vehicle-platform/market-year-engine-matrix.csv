@@ -3,7 +3,6 @@ South Africa,,,,,,,,PROVISIONAL,Populate from official Ford SA documentation and
 Australia,,,,,,,,PROVISIONAL,Populate from official Ford market documentation.
 Europe,,,,,,,,PROVISIONAL,Populate from official Ford market documentation.
 Thailand,,,,,,,,PROVISIONAL,Populate from official Ford market documentation.
-Other markets,,,,,,,,PROVISIONAL,Add rows only when authoritative source is found.
 South Africa,2024,P703 (market code not yet VIN-verified),Wildtrak,2.0L bi-turbo diesel,,10AT,FORD-SA-2024-BROCHURE,DOCUMENTED,Ford SA brochure lists 2.0L Bi-Turbo in Wildtrak variants; engine code and VIN applicability not established.
 South Africa,2024,P703 (market code not yet VIN-verified),Wildtrak; Wildtrak X; Platinum,3.0L V6 turbo-diesel,,10AT,FORD-SA-2024-BROCHURE,DOCUMENTED,Brochure identifies 3.0L V6 Lion diesel for listed variants; do not infer ECU/calibration identity from marketing name.
 South Africa,2024,P703 (market code not yet VIN-verified),XL and other applicable trims (exact trim mapping incomplete),2.0L single-turbo diesel,,6MT/6AT (variant dependent),FORD-SA-2024-BROCHURE,DOCUMENTED,Official brochure range summary lists 2.0L Single-Turbo with 6-speed manual and automatic; exact trim/VIN matrix still required.
