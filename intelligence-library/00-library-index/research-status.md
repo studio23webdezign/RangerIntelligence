@@ -14,7 +14,7 @@ Library release: 0.1.0
 |---|---|---|
 | Repository structure and evidence policy | DOCUMENTED | Maintain as research grows |
 | South African Ford owner-manual entry points | DOCUMENTED | Resolve exact Ranger RA/RB year and VIN-specific manuals |
-| P703 engine/market matrix | PROVISIONAL | Confirm each engine by official market/model-year sources |
+| P703 engine/market matrix | PARTIALLY DOCUMENTED | South African 2024 and 2026 engine families sourced from official Ford brochures/releases; 2022/2023/2025 and VIN-level fitment remain open |
 | Workshop manual index | NOT STARTED | Identify lawful Ford workshop-information access |
 | Wiring and connector documentation | NOT STARTED | Locate variant-specific diagrams and pinouts |
 | OBD-II / CAN / ISO-TP / UDS reference | PROVISIONAL | Select exact standards, editions and licensed references |
@@ -41,3 +41,29 @@ Library release: 0.1.0
 6. Only then define app support claims and implement real read-only communication.
 
 Do not mark a feature supported because it appears in a product brochure or generic protocol reference.
+
+
+## Sprint 1 — South African P703 applicability (initial evidence pass)
+
+### Documented from official Ford South Africa sources
+- 2024 brochure: South African range includes 2.0L single-turbo diesel, 2.0L bi-turbo diesel and 3.0L V6 turbo-diesel variants. The technical table identifies 2.0L Bi-Turbo Wildtrak variants and 3.0L V6 Lion diesel Wildtrak/Platinum variants.
+- MY2026 Ford SA range announcements and brochure: 2.0L diesel, 2.3L EcoBoost petrol and 3.0L V6 diesel variants are listed across specific trims/body styles. The Raptor continues with a 3.0L twin-turbo V6 EcoBoost petrol engine.
+- Current Ford SA specifications page also lists these engine families, but a live page is not sufficient evidence for historical model-year fitment.
+
+### Not yet established
+- Exact platform engineering code for every South African VIN; do not assume a market code from third-party sources.
+- Complete 2022, 2023 and 2025 South African trim/engine matrices.
+- Exact engine codes, PCM part numbers, calibration identifiers and production cut-in dates.
+- Whether every 2024 engine/trim combination remained available for every 2024 build month.
+- VIN-specific transmission, emissions, ECU and network differences.
+- Global market coverage outside South Africa.
+
+### Sprint 1 evidence rule
+The matrix currently records family-level engine fitment only where an official Ford SA source supports it. Blank engine-code fields are intentional. Marketing engine names are not treated as engineering engine codes. A model-year brochure does not prove the configuration of an individual vehicle; VIN/build data and service information are still required.
+
+### Next tasks
+1. Obtain official Ford SA 2022, 2023 and 2025 brochures or dated model specification records.
+2. Extract exact variant/trim/body/driveline combinations from the 2024 and 2026 brochures into separate detailed tables.
+3. Locate Ford VIN/build-data guidance and engine identification references.
+4. Determine the South African engineering platform code from authoritative Ford service/parts information rather than secondary summaries.
+5. Only after South Africa is well sourced, repeat the same process for Australia, Europe, Thailand and other target markets.
