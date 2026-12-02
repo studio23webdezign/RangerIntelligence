@@ -67,3 +67,29 @@ The matrix currently records family-level engine fitment only where an official 
 3. Locate Ford VIN/build-data guidance and engine identification references.
 4. Determine the South African engineering platform code from authoritative Ford service/parts information rather than secondary summaries.
 5. Only after South Africa is well sourced, repeat the same process for Australia, Europe, Thailand and other target markets.
+
+
+## Sprint 1 — South African model-year evidence expansion (2023 and 2025)
+
+### New official sources recorded
+- February 2023 Next-Generation Ranger brochure: confirms South African P703/Next-Generation range families of 2.0L single-turbo diesel, 2.0L bi-turbo diesel and 3.0L V6 turbo-diesel, and lists derivative combinations.
+- September 2025 Ranger specifications brochure: documents 2.0L SiT, 2.0L BiT and 3.0L V6 diesel derivatives, with trim/body/transmission tables.
+- Ford SA press release dated 6 November 2025: states the 2.0L Bi-Turbo will be phased out in the revised range, 2.3L EcoBoost will be introduced, 3.0L V6 diesel expanded, and revised lineup expected in H1 2026. This is an announcement, not a VIN production cut-in record.
+- July 2022 Q3 Ranger brochure lists older-generation derivatives including 3.2 TDCi and a 2.0L Bi-Turbo Raptor. It is retained as exclusion/control evidence and is NOT evidence of P703 fitment.
+
+### Important correction and caution
+The 2022 South African brochure found in this search is not the Next-Generation P703 brochure. Do not automatically include every vehicle registered or sold in calendar year 2022 as P703. Platform applicability must be determined by VIN/build data and official model identity. Ford's owner-manual sitemap has separate Ranger-RA and Ranger-RB year entries for 2022–2026, but those labels alone do not establish the engineering platform or powertrain mapping.
+
+### Current Sprint 1 coverage
+- 2023: official Next-Generation brochure located.
+- 2024: official Ford SA brochure already registered in the matrix.
+- 2025: September brochure and November powertrain transition announcement located.
+- 2026: official Ford SA line-up and brochure sources already registered.
+- 2022: previous-generation brochure found; South African P703 applicability remains unconfirmed.
+
+### Remaining Sprint 1 gaps
+1. Establish whether any South African P703 vehicles were built/sold in calendar 2022 and their VIN/model-year cut-in.
+2. Obtain official 2022/2023/2024/2025 build or VIN identification guidance and engine codes.
+3. Extract all trim/body/drive/transmission combinations into normalized records, not just engine-family summaries.
+4. Confirm production cut-in dates for the revised MY2026 powertrains and distinguish them from announcement dates.
+5. Validate the engineering platform code from Ford service/parts information; avoid assuming RA/RB are the platform engineering code.
