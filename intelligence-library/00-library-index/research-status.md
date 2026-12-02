@@ -158,3 +158,31 @@ No VIN decoding algorithm, synthetic VIN fixture or all-module coverage claim is
 - Ford's official PTS/service-information guide describes VIN-based vehicle selection and technical-information subscriptions in the Ford service-information environment. Regional access and coverage are not established for South Africa; do not assume the US/other-market subscription route applies locally.
 - The acquisition document now recommends authorised dealer build/specification printouts, direct diagnostic identification, and licensed technical documentation. It explicitly rejects scraping/automating dealer portals as an assumed integration route.
 
+## Sprint 1 — South African technical-information access route
+
+### Major new finding: final aftermarket guidelines
+- Located the Competition Commission's September 2024 final *Guidelines for Competition in the South African Automotive Aftermarket*, issued by Government Gazette 51352, Notice 5385, on 4 October 2024.
+- Section 13.1 states the final guideline became effective on 27 March 2025.
+- Section 12.2.1 describes OEM technical information access for independent service providers on reasonable terms, including fees and conditions no less favourable than those for approved dealers and approved motor-body repairers, where applicable.
+- Section 12.2.3 explicitly lists vehicle identification, service records, technical manuals, component/diagnosis information, wiring diagrams, manufacturer DTCs, calibration IDs, proprietary tool information, data-record/two-directional test data, operational software and part numbers.
+- Section 12.2.2 makes security-related access subject to OEM IP/privacy rights and OEM accreditation requirements. Section 12.2.4 permits reasonable confidentiality conditions.
+- The guideline's preface says it is not binding on the Commission, Tribunal or Appeal Court in the exercise of their discretion. It is a documented basis for a formal access request, not a guarantee of unrestricted credentials, free data, public APIs or security access.
+
+### Ford-specific route
+- Ford SA's Right To Repair stakeholder page acknowledges ISP access to OEM technical information on reasonable terms.
+- Ford SA's technical-information support page is recorded as the relevant contact/entry point, but its current subscription offer, pricing and eligibility must be confirmed directly.
+- Ford's vehicle-issues page still says only Ford dealers can verify warranty, recall and latest repair information directly from Ford. Do not assume this negates or fully describes the ISP technical-information access process; obtain Ford's written clarification.
+- The new `03-workshop-manuals/south-africa-technical-information-access.md` records the evidence, limitations and a detailed request list for Ford.
+
+### Ford Ranger BEMM candidate
+- Added Ford's June 2024 Version 6 Ranger Body and Equipment Mounting Manual (BEMM) as source `FORD-RANGER-BEMM-2024`.
+- It contains useful body-conversion/electrical material (battery and grounding, fuses/relays, auxiliary wiring, alternator information) and says further service/maintenance material is available by Motorcraft Service subscription or through the local National Sales Company/dealer.
+- Scope warning: its page footers say "FORD RANGER 2021"; it covers global models/variants and warns some catalogues/versions may not apply to every market. No P703 string or explicit South African P703 VIN applicability was found. It is DOCUMENTED as a Ford BEMM, but its use as P703 South African technical evidence remains PROVISIONAL. It is not a full workshop manual or wiring-diagram set.
+
+### Sprint 1 next actions
+1. Send a written request to Ford SA for ISP/developer access route, pricing, eligibility and terms for P703 technical information.
+2. Obtain a redacted, authorised South African P703 build/specification example.
+3. Confirm the BEMM's precise vehicle/market applicability before using its electrical details for the app.
+4. Keep the engine-code and calibration-ID fields blank until Ford build/parts/service data or validated module identification supports them.
+5. Continue detailed model/trim/body/drive/transmission extraction from dated SA brochures; do not turn BEMM/global data into local fitment claims.
+
