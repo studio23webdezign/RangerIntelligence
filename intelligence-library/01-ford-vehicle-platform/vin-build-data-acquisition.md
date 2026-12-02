@@ -72,3 +72,20 @@ Sprint 1 cannot be closed until the team has:
 - confirmed how imported and locally assembled variants are represented;
 - a redacted/synthetic test fixture grounded in the authoritative specification; and
 - a normalized matrix with every CSV row structurally valid and every claim linked to a source.
+
+## Additional South African service-information evidence
+
+Ford South Africa states that dealer-performed service records are added to the customer's Ford account and can be viewed by the owner through the Ford website or app. This is a VIN-linked service-history route, not a complete engineering build sheet.
+
+Ford South Africa also states that only Ford dealers can verify warranty, recall and the latest repair information directly from Ford. This makes an authorised dealer the best documented South African route for resolving vehicle-specific repair applicability at this stage. It does not prove that independent developers can access Ford's internal technical systems.
+
+Ford's official Service Information help guide describes the Professional Technician System (PTS), VIN-based vehicle selection and technical-information subscriptions in the Ford service-information environment. The guide is not proof of South African account eligibility, regional content coverage or P703 support. Treat it as a lead to verify with Ford SA, not an integration dependency.
+
+## Refined access decision
+
+Do not design the MVP around scraping or automating a Ford dealer portal. First establish whether Ford SA offers an authorised independent-repairer subscription or a documented API/data-access agreement. Until confirmed, use:
+- public Ford brochures and owner manuals for published model/owner information;
+- customer-authorised dealer build/specification printouts for exact build identity;
+- diagnostic identification read directly from the vehicle for module hardware/software identity; and
+- licensed technical documentation for repair procedures, wiring and connector data.
+
